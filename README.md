@@ -5,7 +5,7 @@
 
 ## 📌  About Me
 - 🔭 Currently focusing on: Chilling and slacking off
-- 🌱 Learning: .NET 
+- 🌱 Learning: .NET,Kotlin,Rust
 - ⚡ Interests: Steam gaming enthusiast
 
 ## 😙  Sponsor
